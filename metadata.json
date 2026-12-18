@@ -1,0 +1,8 @@
+{
+  "name": "Aether Legends",
+  "description": "Online multiplayer 5v5-style fantasy MOBA arena game inspired by Mobile Legends with smooth touch joystick controls, aimable skillshots, turrets, minions, and live WebSocket matchmaking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
